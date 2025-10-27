@@ -1,1 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boas-vindas</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f5f5;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        input {
+            padding: 10px;
+            font-size: 16px;
+            border: 2px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            margin-left: 10px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        p {
+            font-size: 18px;
+            margin-top: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Programa de Boas-vindas</h1>
+    <p>Digite seu nome abaixo:</p>
+
+    <input type="text" id="nome" placeholder="Qual é o seu nome?">
+    <button onclick="mostrarMensagem()">Enviar</button>
+
+    <p id="mensagem"></p>
+
+    <script>
+        function mostrarMensagem() {
+            const nome = document.getElementById('nome').value.trim();
+            const mensagem = document.getElementById('mensagem');
+
+            if (nome) {
+                mensagem.textContent = `${nome}, é um prazer te conhecer!`;
+            } else {
+                mensagem.textContent = 'Por favor, digite seu nome!';
+            }
+        }
+    </script>
+
+</body>
+</html>
 
